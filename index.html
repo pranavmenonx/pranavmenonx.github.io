@@ -1,110 +1,457 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" class="flow-v2">
 <head>
-  <link href='https://fonts.googleapis.com/css?family=Audiowide' rel='stylesheet'>
-  <meta charset="UTF-8">
-  <!-- For responsive page -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <meta name="description" content="Basic HTML5 Document" />
-  <meta name="keywords" content="HTML5, Responsive"/>
-  <title>Pranav Menon's Website</title>
-  <link rel="stylesheet" type="text/css" href="genericportfoliostyle.css" />
-  <style>
-  body {
-      font-family: 'Audiowide';
-  }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Pranav Menon — Software Engineer III, Backend &amp; Distributed Systems</title>
+<meta name="description" content="Pranav Menon is a Software Engineer III at Walmart Global Tech. He builds event-driven catalog systems that move data through intake, validation, and orchestration, and AI-assisted tools that help engineers diagnose problems faster.">
+<link rel="stylesheet" href="styles.css">
 </head>
-
-
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-  <video autoplay muted loop id="myVideo">
-    <source src="spaceman.mp4" type="video/mp4">
-  </video>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">Pranav Menon</a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#platform">Platform</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <details class="nav-menu">
+      <summary>Sections</summary>
+      <nav aria-label="Sections">
+        <a href="#platform">Platform</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </details>
+    <a class="resume-chip" href="resume.pdf">Résumé · PDF</a>
+  </div>
+</header>
 
-<div id="header">
+<main id="main">
+  <!-- ============ HERO, ~90vh, left-biased, sparse ============ -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-wrap">
+      <div class="story">
+        <p class="eyebrow">Software Engineer III — Backend &amp; Distributed Systems</p>
+        <h1 id="hero-title"><span class="mask-line"><span class="mask-inner">Pranav</span></span><span class="mask-line"><span class="mask-inner">Menon</span></span></h1>
+        <p class="lede">I build the systems that keep high-volume work moving.</p>
+        <p class="plain">At Walmart Global Tech, I work on event-driven systems that move catalog data through intake, validation, and orchestration — and I build AI-assisted tools that help engineers diagnose problems and ship fixes faster.</p>
+        <p class="hero-stack"><span>Core stack</span> Java · Spring Boot · Kafka · Kubernetes</p>
+        <p class="hero-fact"><strong>650M+ Kafka events a day</strong> <span>across the platform I work on.</span></p>
+        <p class="cta-row">
+          <a class="link-strong magnetic" href="mailto:pranav7312@gmail.com">pranav7312@gmail.com</a>
+          <a href="https://linkedin.com/in/pranav-menon-7b5602193/">LinkedIn</a>
+          <a href="https://github.com/pranavmenonx">GitHub</a>
+          <a href="#work">Selected work ↓</a>
+          <a class="resume-note" href="resume.pdf">Résumé — PDF</a>
+        </p>
+      </div>
+      <div class="margin">
+        <figure class="hero-strip" aria-hidden="true">
+          <svg viewBox="0 0 220 120" role="img" aria-label="">
+            <title>Detail of the message strip</title>
+            <line x1="8" y1="92" x2="212" y2="92" stroke="#B8BBB4" stroke-width="1"></line>
+            <line x1="28" y1="92" x2="28" y2="64" stroke="#171B1E" stroke-width="2"></line>
+            <line x1="52" y1="92" x2="52" y2="74" stroke="#171B1E" stroke-width="2"></line>
+            <line x1="71" y1="92" x2="71" y2="52" stroke="#171B1E" stroke-width="2"></line>
+            <line x1="98" y1="92" x2="98" y2="70" stroke="#171B1E" stroke-width="2"></line>
+            <line x1="118" y1="92" x2="118" y2="58" stroke="#171B1E" stroke-width="2"></line>
+            <line x1="142" y1="92" x2="142" y2="46" stroke="#B63E2B" stroke-width="3"></line>
+            <line x1="168" y1="92" x2="168" y2="68" stroke="#171B1E" stroke-width="2"></line>
+            <line x1="189" y1="92" x2="189" y2="76" stroke="#171B1E" stroke-width="2"></line>
+            <line x1="206" y1="92" x2="206" y2="60" stroke="#171B1E" stroke-width="2"></line>
+          </svg>
+          <figcaption>ingest · validate · orchestrate</figcaption>
+        </figure>
+        <p class="proof"><span class="proof-rule" aria-hidden="true"></span><span class="proof-note">platform scale</span></p>
+      </div>
+    </div>
+  </section>
 
-<div align="left">
-<a href="https://www.linkedin.com/in/pranav-menon-7b5602193/" HEIGHT=50><img src="https://cdn.iconscout.com/icon/free/png-256/linkedin-3691226-3073746.png" HEIGHT=50></a>
-<a href="https://github.com/pranavmenonx"><IMG SRC="https://icon-library.com/images/github-icon-png/github-icon-png-29.jpg" HEIGHT=50></a>
-<a href="https://www.facebook.com/pranavmenonx/"><IMG SRC="https://cdn.iconscout.com/icon/free/png-256/facebook-logo-2019-1597680-1350125.png" HEIGHT=50></a>
-</div>
+  <!-- ============ DELIBERATE PAUSE, 35–50vh ============ -->
+  <section class="pause" aria-label="Pause">
+    <p>The difficult part is deciding what moves forward.</p>
+  </section>
 
-<h2><b>Pranav Menon</b></h2>
+  <!-- ============ THE FLOW, 220–260vh wrapper, sticky dark visual ============ -->
+  <section class="flow-wrap" id="flowWrap" aria-labelledby="flow-title">
+    <h2 id="flow-title" class="visually-hidden">The flow — how events move through the platform</h2>
+    <div class="flow-sticky">
+      <div class="flow-inner">
+        <div class="flow-head">
+          <p class="flow-kicker">The flow — a conceptual strip</p>
+          <div class="flow-tools">
+            <div class="stage-buttons" role="group" aria-label="Flow stages">
+              <button type="button" class="stage-btn" data-stage="0" aria-pressed="false">Ingest</button>
+              <button type="button" class="stage-btn" data-stage="1" aria-pressed="false">Validate</button>
+              <button type="button" class="stage-btn" data-stage="2" aria-pressed="false">Orchestrate</button>
+            </div>
+            <button type="button" class="motion-toggle" id="motionToggle" aria-pressed="false">Motion: on</button>
+          </div>
+        </div>
+        <figure class="flow-figure" id="flowFigure">
+          <div class="flow-stage" id="flowStage">
+            <div class="flow-ghost" id="flowGhost" aria-hidden="true"><span id="flowGhostLabel">Arrival</span></div>
+            <svg class="flow-svg flow-svg-back" viewBox="0 0 900 360" role="img" aria-label="Conceptual message strip: irregular marks arrive, a vermilion decision mark checks them, and the survivors align into ordered lanes.">
+              <title>Message strip: arrival, validation, outcome</title>
+              <desc>One strip, three phases. Arrival: many irregular marks pour in. Validation: a vermilion decision mark rises and bad data stops. Outcome: the remaining marks align into ordered lanes. Abstract illustration, not a real architecture.</desc>
+              <defs>
+                <filter id="grain" x="0" y="0" width="100%" height="100%">
+                  <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"></feTurbulence>
+                  <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.95  0 0 0 0 0.94  0 0 0 0 0.91  0 0 0 0.06 0"></feColorMatrix>
+                </filter>
+              </defs>
+              <g class="strip-phase" data-phase="0">
+                <text class="strip-label" x="8" y="30">Arrival</text>
+                <text class="strip-note" x="8" y="52">events pour in — 650M+ a day across the platform</text>
+              </g>
+              <g class="strip-phase" data-phase="1">
+                <text class="strip-label" x="8" y="30">Validation decision</text>
+                <text class="strip-note" x="8" y="52">contracts checked up front — bad data stops here</text>
+              </g>
+              <g class="strip-phase" data-phase="2">
+                <text class="strip-label" x="8" y="30">Routed outcome</text>
+                <text class="strip-note" x="8" y="52">clean work routed onward, each workflow with a clear owner</text>
+              </g>
+              <line x1="8" y1="200" x2="892" y2="200" stroke="#3a4148" stroke-width="1"></line>
+              <g id="flowMarks" stroke="#F2F0E9" stroke-width="2">
+                <line x1="60" y1="200" x2="60" y2="172" data-x0="60" data-h0="28" data-x1="80" data-side="l"></line>
+                <line x1="92" y1="200" x2="92" y2="182" data-x0="92" data-h0="18" data-x1="118" data-side="l"></line>
+                <line x1="118" y1="200" x2="118" y2="158" data-x0="118" data-h0="42" data-x1="156" data-side="l"></line>
+                <line x1="155" y1="200" x2="155" y2="176" data-x0="155" data-h0="24" data-x1="155" data-side="l" data-stop="1"></line>
+                <line x1="178" y1="200" x2="178" y2="154" data-x0="178" data-h0="46" data-x1="194" data-side="l"></line>
+                <line x1="214" y1="200" x2="214" y2="184" data-x0="214" data-h0="16" data-x1="232" data-side="l"></line>
+                <line x1="240" y1="200" x2="240" y2="166" data-x0="240" data-h0="34" data-x1="270" data-side="l"></line>
+                <line x1="283" y1="200" x2="283" y2="178" data-x0="283" data-h0="22" data-x1="308" data-side="l"></line>
+                <line x1="305" y1="200" x2="305" y2="160" data-x0="305" data-h0="40" data-x1="380" data-side="l"></line>
+                <line x1="348" y1="200" x2="348" y2="186" data-x0="348" data-h0="14" data-x1="348" data-side="l" data-stop="1"></line>
+                <line x1="372" y1="200" x2="372" y2="170" data-x0="372" data-h0="30" data-x1="418" data-side="l"></line>
+                <line x1="410" y1="200" x2="410" y2="156" data-x0="410" data-h0="44" data-x1="456" data-side="l"></line>
+                <line x1="448" y1="200" x2="448" y2="180" data-x0="448" data-h0="20" data-x1="494" data-side="l"></line>
+                <line x1="470" y1="200" x2="470" y2="164" data-x0="470" data-h0="36" data-x1="532" data-side="r"></line>
+                <line x1="512" y1="200" x2="512" y2="188" data-x0="512" data-h0="12" data-x1="570" data-side="r"></line>
+                <line x1="545" y1="200" x2="545" y2="168" data-x0="545" data-h0="32" data-x1="545" data-side="r" data-stop="1"></line>
+                <line x1="590" y1="200" x2="590" y2="176" data-x0="590" data-h0="24" data-x1="608" data-side="r"></line>
+                <line x1="620" y1="200" x2="620" y2="158" data-x0="620" data-h0="42" data-x1="680" data-side="r"></line>
+                <line x1="668" y1="200" x2="668" y2="182" data-x0="668" data-h0="18" data-x1="718" data-side="r"></line>
+                <line x1="700" y1="200" x2="700" y2="166" data-x0="700" data-h0="34" data-x1="756" data-side="r"></line>
+                <line x1="742" y1="200" x2="742" y2="188" data-x0="742" data-h0="12" data-x1="794" data-side="r"></line>
+                <line x1="780" y1="200" x2="780" y2="170" data-x0="780" data-h0="30" data-x1="780" data-side="r" data-stop="1"></line>
+                <line x1="815" y1="200" x2="815" y2="178" data-x0="815" data-h0="22" data-x1="832" data-side="r"></line>
+                <line x1="850" y1="200" x2="850" y2="162" data-x0="850" data-h0="38" data-x1="870" data-side="r"></line>
+              </g>
+              <rect x="0" y="0" width="900" height="360" filter="url(#grain)" opacity="0.5" pointer-events="none"></rect>
+            </svg>
+            <svg class="flow-svg flow-svg-front" viewBox="0 0 900 360" aria-hidden="true">
+              <line id="flowDecision" x1="450" y1="200" x2="450" y2="200" stroke="#B63E2B" stroke-width="3"></line>
+            </svg>
+          </div>
+          <div class="flow-captions">
+            <p class="flow-caption" data-state="0">Arrival — events pour in from catalog workflows, 650M+ a day across the platform.</p>
+            <p class="flow-caption" data-state="1">Validation decision — contracts are checked up front; bad data stops here, where it is cheapest to fix.</p>
+            <p class="flow-caption" data-state="2">Routed outcome — clean work is routed through orchestrated workflows, each with a clear owner.</p>
+          </div>
+          <div class="flow-evidence">
+            <p class="flow-evidence-line" data-state="0"><span class="flow-evidence-label">Platform scale —</span> <a href="#top">650M+ Kafka events a day across the platform I work on.</a></p>
+            <p class="flow-evidence-line" data-state="1"><span class="flow-evidence-label">Validation result —</span> <a href="#validation">30% less processing time, 15% fewer errors across the validated workflows.</a></p>
+            <p class="flow-evidence-line" data-state="2"><span class="flow-evidence-label">Scheduler + search result —</span> <a href="#scheduler">After the scheduler and search modernization: 3× throughput, 40% less operational overhead, supporting 200M+ production records a day.</a></p>
+          </div>
+          <div class="flow-scrub">
+            <div class="flow-scrub-track" id="flowScrubTrack">
+              <div class="flow-scrub-fill" id="flowScrubFill"></div>
+              <span class="flow-scrub-stop" style="left: 12%;">Ingest</span>
+              <span class="flow-scrub-stop" style="left: 45%;">Validate</span>
+              <span class="flow-scrub-stop" style="left: 85%;">Orchestrate</span>
+              <div class="flow-scrub-handle" id="flowScrubHandle"></div>
+            </div>
+            <p class="flow-scrub-hint" id="flowHint">Drag the strip or the handle to move events through the flow. Arrow keys step; Page Up and Page Down jump between stages.</p>
+          </div>
+          <p class="flow-status visually-hidden" id="flowStatus" role="status"></p>
+        </figure>
+      </div>
+    </div>
+  </section>
 
-<p>
+  <!-- ============ PLATFORM CONTEXT — scale, stated once, typographically ============ -->
+  <section class="section section-platform" id="platform" aria-labelledby="platform-title">
+    <div class="wrap">
+      <div class="story">
+        <p class="eyebrow">Platform context</p>
+        <h2 id="platform-title">One platform, hundreds of millions of events.</h2>
+        <p class="section-intro">I work on catalog intake and orchestration at Walmart Global Tech: the systems that take in catalog data, check it, and route it to where it needs to go. The numbers below describe the platform — not anything I own single-handedly.</p>
+        <dl class="scale-list">
+          <div class="scale-row">
+            <dt>650M+</dt>
+            <dd>Kafka events a day, across the platform</dd>
+          </div>
+          <div class="scale-row">
+            <dt>2.3M+</dt>
+            <dd>catalog items a day moving through onboarding</dd>
+          </div>
+          <div class="scale-row">
+            <dt>19</dt>
+            <dd>microservices in the event platform</dd>
+          </div>
+          <div class="scale-row">
+            <dt>2,300+</dt>
+            <dd>Kubernetes pods running the workloads</dd>
+          </div>
+          <div class="scale-row">
+            <dt>150</dt>
+            <dd>workflows orchestrated end to end</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="margin">
+        <p class="proof"><span class="proof-rule" aria-hidden="true"></span><span class="proof-note">platform scale — these figures describe the platform, not one person’s ownership</span></p>
+      </div>
+    </div>
+  </section>
 
-<h3>Computer Science<br>
-<a href="https://scholars.umd.edu/programs/sdu">College Park Scholars</a>-Science, Discovery and Universe</h3>
+  <!-- ============ SELECTED WORK ============ -->
+  <section class="section section-work" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="story">
+        <p class="eyebrow">Selected work</p>
+        <h2 id="work-title">Cases, with the decision in the open.</h2>
+        <p class="section-intro">Each case states the problem, the engineering decision, and the outcome — the parts a hiring manager actually needs. Figures come from my résumé, with their original scope kept intact.</p>
+      </div>
+    </div>
 
-</div>
+    <!-- Validation case: decision sentence, then large outcome, then dense text -->
+    <article class="case case-validation" id="validation" aria-labelledby="validation-title">
+      <div class="wrap">
+        <div class="story">
+          <p class="case-label">Validation frameworks</p>
+          <h3 id="validation-title"><span class="phrase">Bad data should fail early,</span> <span class="phrase">not late.</span></h3>
+          <p class="decision-line">Check payloads and contracts up front, before orchestration, so bad data is caught where it is cheapest to fix.</p>
+          <p class="tech-line"><span>Stack</span> Java · Spring Boot · Kafka</p>
+          <p class="outcome-big"><span class="outcome-num" data-count="30" data-suffix="%">30%</span> less processing time <span class="outcome-sep">·</span> <span class="outcome-num" data-count="15" data-suffix="%">15%</span> fewer errors</p>
+          <div class="case-prose">
+            <p><span class="prose-label">Problem.</span> Catalog workflows move millions of items a day. Bad payloads and broken contracts used to surface late — after work had already been routed and allocated.</p>
+            <p><span class="prose-label">Decision.</span> Build validation frameworks that check payloads and contracts up front, before orchestration, so the check happens once and the rest of the pipeline can trust it.</p>
+            <p><span class="prose-label">Outcome.</span> 30% less processing time and 15% fewer errors across the validated workflows.</p>
+          </div>
+          <figure class="compare-figure">
+            <figcaption>Indexed comparison — before = 100. Relative change only; no absolute baselines are implied.</figcaption>
+            <div class="compare-row">
+              <span class="compare-label">Processing time</span>
+              <span class="compare-bars"><span class="bar bar-before" style="--w: 100%"></span><span class="bar bar-after" style="--w: 70%"></span></span>
+              <span class="compare-values">100 → 70</span>
+            </div>
+            <div class="compare-row">
+              <span class="compare-label">Errors</span>
+              <span class="compare-bars"><span class="bar bar-before" style="--w: 100%"></span><span class="bar bar-after" style="--w: 85%"></span></span>
+              <span class="compare-values">100 → 85</span>
+            </div>
+          </figure>
+        </div>
+        <div class="margin">
+          <p class="proof"><span class="proof-rule" aria-hidden="true"></span><span class="proof-note">validation work</span></p>
+        </div>
+      </div>
+    </article>
 
-<div id="content">
+    <!-- Scheduler case: compact, hard cut -->
+    <article class="case case-scheduler" id="scheduler" aria-labelledby="scheduler-title">
+      <div class="wrap">
+        <div class="story">
+          <p class="case-label">Scheduler &amp; search modernization</p>
+          <h3 id="scheduler-title"><span class="phrase">Modernize the path,</span> <span class="phrase">don’t bolt things on.</span></h3>
+          <p class="decision-line">Modernize the scheduler and move search to Elasticsearch, refactoring the backend around the new path instead of bolting a new store onto the old one.</p>
+          <p class="tech-line"><span>Stack</span> Java · Spring Boot · Kafka · Elasticsearch</p>
+          <p><span class="prose-label">Problem.</span> The scheduling and search layer behind catalog workflows had grown slow and expensive to run.</p>
+          <p><span class="prose-label">Outcome.</span> <strong>3× throughput</strong> and <strong>40% less operational overhead</strong>, supporting 200M+ production records a day.</p>
+          <figure class="compare-figure">
+            <figcaption>Relative comparison — throughput before and after modernization.</figcaption>
+            <div class="compare-row">
+              <span class="compare-label">Before</span>
+              <span class="compare-bars"><span class="bar bar-before" style="--w: 33%"></span></span>
+              <span class="compare-values">1×</span>
+            </div>
+            <div class="compare-row">
+              <span class="compare-label">After</span>
+              <span class="compare-bars"><span class="bar bar-after" style="--w: 100%"></span></span>
+              <span class="compare-values" data-count="3" data-from="1" data-suffix="×">3×</span>
+            </div>
+          </figure>
+        </div>
+        <div class="margin">
+          <p class="proof"><span class="proof-rule" aria-hidden="true"></span><span class="proof-note">scheduler modernization</span></p>
+        </div>
+      </div>
+    </article>
 
+    <!-- Migration case: quiet full-width interruption -->
+    <article class="case case-migration" id="migration" aria-labelledby="migration-title">
+      <div class="wrap">
+        <div class="story">
+          <p class="case-label">C# migration · Reliance Standard internship, 2022</p>
+          <h3 id="migration-title"><span class="phrase">Fourteen hours of weekly processing,</span> <span class="phrase">down to under two.</span></h3>
+          <p class="tech-line"><span>Stack</span> C# · REST API · JWT</p>
+          <p><span class="prose-label">Problem.</span> A migration tool processed weekly batches through hand-tended steps that ate most of a working day, every week.</p>
+          <p><span class="prose-label">Decision.</span> Rebuild it as a C# REST API with JWT-based permission handling, automating the weekly migration end to end with proper access control.</p>
+          <p><span class="prose-label">Outcome.</span> Weekly processing fell from <strong>14 hours to under two</strong> — about 85% less time. Delivered across 7+ sprints, with testing for 20+ application components.</p>
+        </div>
+      </div>
+      <figure class="migration-figure">
+        <div class="wrap">
+          <div class="story">
+            <figcaption>Hours per week, before and after the migration. Internship work, 2022.</figcaption>
+            <div class="compare-row">
+              <span class="compare-label">Before</span>
+              <span class="compare-bars"><span class="bar bar-before" style="--w: 100%"></span></span>
+              <span class="compare-values">14 hrs / week</span>
+            </div>
+            <div class="compare-row">
+              <span class="compare-label">After</span>
+              <span class="compare-bars"><span class="bar bar-after" style="--w: 14%"></span></span>
+              <span class="compare-values" data-count="2" data-from="14" data-suffix=" hrs / week" data-final="&lt;2 hrs / week">&lt;2 hrs / week</span>
+            </div>
+          </div>
+          <div class="margin">
+            <p class="proof"><span class="proof-rule" aria-hidden="true"></span><span class="proof-note">2022 internship</span></p>
+          </div>
+        </div>
+      </figure>
+    </article>
+  </section>
 
-</p>
+  <!-- ============ AI + COMPILER — short essay, no diagrams ============ -->
+  <section class="section section-ai" id="ai" aria-labelledby="ai-title">
+    <div class="wrap">
+      <div class="story">
+        <p class="eyebrow">AI-assisted tooling</p>
+        <h2 id="ai-title">Tools that make the next decision easier.</h2>
+        <p class="tech-line"><span>Stack</span> MCP servers · RAG · tool calling · LangChain · AI evaluation</p>
+        <p>Beyond the platform work, I build tooling that helps engineers understand what a system is doing and decide what to do next. When a workflow breaks, engineers lose time hunting through logs, tickets, and dashboards to find what actually went wrong. The diagnostics and triage tooling I build retrieves the relevant knowledge and checks root-cause claims against system evidence — plus reusable agent frameworks and evaluations adopted across nine applications. The result is faster, evidence-backed triage, and a shared evaluation practice for agent tooling. The diagnostics and knowledge platform spans 30+ microservices.</p>
+        <p>Separately, an LLVM-accelerated SQL query compiler for Kafka streams — current-role work at Walmart Global Tech — is one part of a broader stream-processing practice, not a standalone product. It is listed here at the public level only: no implementation details and no performance claims.</p>
+        <p class="disclosure">A note on wording: the AI work described here is presented at the level my résumé supports. I do not publish deployment details, internal tool names, or production claims for it here.</p>
+      </div>
+    </div>
+  </section>
 
-<div id="picture">
-<img src="pranavcircle.png"><br>
-It's me :)
+  <!-- ============ STACK TICKER — slow mono divider, pausable ============ -->
+  <div class="ticker" id="stackTicker" role="region" aria-label="Technologies ticker">
+    <button type="button" class="ticker-toggle" id="tickerToggle" aria-pressed="false">Pause ticker</button>
+    <div class="ticker-viewport">
+      <div class="ticker-track">
+        <span class="ticker-set">Java · Python · C# · JavaScript · TypeScript · SQL · Rust · Spring Boot · Kafka · Kubernetes · Docker · Azure · FastAPI · REST APIs · PostgreSQL · Cassandra · Redis · Elasticsearch · MySQL · Pandas · MCP servers · RAG · LangChain · Microservices · Event-driven architecture</span>
+        <span class="ticker-set ticker-set-dup" aria-hidden="true">Java · Python · C# · JavaScript · TypeScript · SQL · Rust · Spring Boot · Kafka · Kubernetes · Docker · Azure · FastAPI · REST APIs · PostgreSQL · Cassandra · Redis · Elasticsearch · MySQL · Pandas · MCP servers · RAG · LangChain · Microservices · Event-driven architecture</span>
+      </div>
+    </div>
+  </div>
 
-</div>
+  <!-- ============ SKILLS — compact evidence-linked index ============ -->
+  <section class="section section-skills" id="skills" aria-labelledby="skills-title">
+    <div class="wrap">
+      <div class="story">
+        <p class="eyebrow">Skills</p>
+        <h2 id="skills-title">What I reach for, and where it shows up.</h2>
+        <dl class="skill-index">
+          <div class="skill-row">
+            <dt>Languages</dt>
+            <dd>Java · Python · C# · JavaScript · TypeScript · SQL · Rust</dd>
+            <dd class="skill-seen">Seen in: <a href="#validation">validation</a>, <a href="#scheduler">scheduler</a>, <a href="#migration">migration</a></dd>
+          </div>
+          <div class="skill-row">
+            <dt>Backend &amp; infrastructure</dt>
+            <dd>Spring Boot · Kafka · Kubernetes · Docker · Azure · FastAPI · REST APIs · system design</dd>
+            <dd class="skill-seen">Seen in: <a href="#platform">platform</a>, <a href="#scheduler">scheduler</a></dd>
+          </div>
+          <div class="skill-row">
+            <dt>Data</dt>
+            <dd>PostgreSQL · Cassandra · Redis · Elasticsearch · MySQL · Pandas · data modeling</dd>
+            <dd class="skill-seen">Seen in: <a href="#scheduler">scheduler</a>, <a href="#platform">platform</a></dd>
+          </div>
+          <div class="skill-row">
+            <dt>AI tooling</dt>
+            <dd>MCP servers · RAG · tool calling · prompt engineering · LangChain · AI evaluation · workflow orchestration</dd>
+            <dd class="skill-seen">Seen in: <a href="#ai">diagnostics &amp; triage</a></dd>
+          </div>
+          <div class="skill-row">
+            <dt>Systems concepts</dt>
+            <dd>Microservices · event-driven architecture · asynchronous processing · distributed workflows · high-concurrency systems · low-latency systems</dd>
+            <dd class="skill-seen">Seen in: <a href="#platform">platform</a></dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
 
+  <!-- ============ EXPERIENCE & EDUCATION — open chronological list ============ -->
+  <section class="section section-experience" id="experience" aria-labelledby="experience-title">
+    <div class="wrap">
+      <div class="story">
+        <p class="eyebrow">Experience &amp; education</p>
+        <h2 id="experience-title">Where I’ve been.</h2>
+        <ol class="timeline">
+          <li>
+            <p class="timeline-date">Feb 2024 — present</p>
+            <h3>Software Engineer III — Walmart Global Tech, Sunnyvale, CA</h3>
+            <p>Catalog Intake &amp; Orchestration. Event-driven backend systems and AI-assisted engineering tools, on the platform described above.</p>
+            <p class="tech-line"><span>Stack</span> Java · Spring Boot · Kafka · Kubernetes</p>
+          </li>
+          <li>
+            <p class="timeline-date">Aug 2026 — May 2028 (expected)</p>
+            <h3>M.S. Computer Science, AI — Georgia Institute of Technology</h3>
+            <p>In progress, part-time. Coursework includes CGAI (CS 8803, Computer Graphics in the AI Era): GLSL ray tracing, NeRF, and 3D Gaussian splatting.</p>
+          </li>
+          <li>
+            <p class="timeline-date">2023</p>
+            <h3>Software Engineering Intern — Walmart Global Tech</h3>
+            <p>Built a Product Type specification tool that automated support work — 40% fewer support tickets. Also a schema validation utility and React/TypeScript applications with real-time API integrations; above 95% unit-test coverage.</p>
+          </li>
+          <li>
+            <p class="timeline-date">Dec 2023</p>
+            <h3>B.S. Computer Science — University of Maryland, College Park</h3>
+            <p>Minor in Entrepreneurship and Technology.</p>
+          </li>
+          <li>
+            <p class="timeline-date">2022</p>
+            <h3>Software Engineering Intern — Reliance Standard</h3>
+            <p>C# REST API migration with JWT-based permission handling. Weekly processing fell from 14 hours to under two.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
 
-<p>
+  <!-- ============ CONTACT — near-empty, still ending ============ -->
+  <section class="section section-contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="story">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Let’s talk about systems that hold up at scale.</h2>
+        <p>I’m open to backend and distributed-systems roles where the work is measured in throughput, reliability, and the decisions behind them.</p>
+        <p class="contact-email"><a href="mailto:pranav7312@gmail.com">pranav7312@gmail.com</a></p>
+        <p class="contact-links">
+          <a href="https://linkedin.com/in/pranav-menon-7b5602193/">LinkedIn</a>
+          <a href="https://github.com/pranavmenonx">GitHub</a>
+          <a class="resume-note" href="resume.pdf">Résumé — PDF</a>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
 
-Email: <a href="mailto:youremailaddress">pranav7312@gmail.com</a><br>
-</p>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="story">
+      <p>© 2026 Pranav Menon · Sunnyvale, California</p>
+      <p>Diagrams on this page are conceptual illustrations, not replicas of any real architecture. Built with plain HTML, CSS, and JavaScript — no tracking, no frameworks.</p>
+    </div>
+  </div>
+</footer>
 
-<p>
-  My name is Pranav Menon and I am currently a junior at the University of Maryland @ College Park. I graduated high school from Robbinsville High School which is located in New Jersey. I consider myself a problem solver, possessing strong analytical skills and a flair for math, statistics, and computers. I am currently a Computer Science major and my goal is a career in computation-based problem solving, where I can effectively utilize my skills to solve real-world problems. I took multiple intrusive computer science courses in school and then, independently, I learned Python programming and gained a foundational understanding of data science and machine learning models. No matter how hard I tried to develop seemingly-perfect solutions, I was constantly discovering new and more creative ways to approach each task; at the core of my passion for Computer Science is the flexibility of deftly deploying creativity and programming a plethora of algorithms to solve a single problem.
-</p>
-<br clear="right" />
-
-
-<p>
-</p>
-
-<u>Links to Items:</u>
-<ul>
-
-
-
-<li><a href="CMSC320finalprj.html">CMSC 320 final project</a>
-    <!--
-<li><a href="genericreflectionpage.html">testing data</a>
-<li><a href="genericreflectionpage.html">Fall and Spring Reflection</a>
-</ul>-->
-
-
-
-<p>
-
-
-<u>External Links:</u><br>
-<a href="https://anime-update.com/animelist/popular">I watch a lot of anime :) Click here to visit the website I use</a>
-</p>
-
-
-<br clear="right" />
-
-
-<p>
-
-
-
-</div>
-
-
-<div id="footer">
-
-<hr>
-
-<h6>Last modified: 12 December 2022</h6>
-
-</div>
-
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="flow.js" defer></script>
 </body>
 </html>
