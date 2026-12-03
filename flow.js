@@ -22,8 +22,8 @@
   'use strict';
 
   var root = document.documentElement;
-  /* v2 preview only: this fork must never run on the live page. The
-   * preview html carries class="flow-v2"; without it, do nothing. */
+  /* Live gate: this fork runs only when the page carries
+   * class="flow-v2"; without it, do nothing. */
   if (!root.classList.contains('flow-v2')) return;
   root.classList.add('js');
 
@@ -53,7 +53,7 @@
 
   /* v2 additions: the scrub rail, the stage evidence readout, and the
    * ghost position preview. All of them read the same progress clock
-   * as the strip, so they can never disagree with it. */
+   * as the strip. */
   var flowStageEl = document.getElementById('flowStage');
   var scrubTrack = document.getElementById('flowScrubTrack');
   var scrubFill = document.getElementById('flowScrubFill');
@@ -594,6 +594,11 @@
     if (e && e.pointerId !== undefined && activePointerId !== null && e.pointerId !== activePointerId) return;
     dragging = false;
     activePointerId = null;
+    /* The drag's end is itself a manual input: bump the sequence so
+     * a scroll frame queued during the drag goes stale instead of
+     * executing after release and overwriting the held position. The
+     * next scroll event queues a fresh frame and resumes scrub. */
+    interactionSeq++;
   }
 
   [flowStageEl, scrubTrack].forEach(function (el) {
@@ -696,8 +701,10 @@
   /* ---------- scroll scrub (rAF-throttled, passive) ----------
    * A scroll frame is stale if a manual input took ownership after
    * the scroll event was queued, or while a drag owns the clock:
-   * the reader's hand wins over the page position. After release
-   * the held progress stands until the next scroll event. */
+   * the reader's hand wins over the page position. Ending a drag
+   * bumps the sequence, so a frame queued mid-drag goes stale
+   * instead of executing after release. After release the held
+   * progress stands until the next scroll event. */
   var scrollQueued = false;
   function onScroll() {
     if (scrollQueued || motionOff) return;
