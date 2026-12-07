@@ -279,7 +279,7 @@
         return line.getAttribute('y1') !== line.getAttribute('y2');
       });
       heroTicks.forEach(function (tick) {
-        var isDecision = tick.getAttribute('stroke') === '#B63E2B';
+        var isDecision = tick.getAttribute('stroke') === '#FF5C9E';
         gsap.to(tick, {
           attr: { y2: isDecision ? 52 : 64 },
           ease: 'none',

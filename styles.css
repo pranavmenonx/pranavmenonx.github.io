@@ -889,6 +889,11 @@ html.flow-v2.js .flow-evidence-line { display: none; }
 html.flow-v2.js .flow-evidence-line.is-active { display: block; }
 html.flow-v2 .flow-evidence-line a { color: inherit; }
 html.flow-v2.js.motion-off .flow-evidence-line { display: block; margin-bottom: 0.4em; }
+/* Motion-off stage pick: hide the non-selected evidence lines too,
+   mirroring the caption rule above — otherwise the readout mismatches
+   the selected stage. */
+html.flow-v2.js.motion-off .flow-figure.flow-single .flow-evidence-line { display: none; }
+html.flow-v2.js.motion-off .flow-figure.flow-single .flow-evidence-line.is-active { display: block; }
 
 /* ---------- scrub rail ----------
    A labeled rail under the figure: three stops at the held stage
@@ -1034,4 +1039,377 @@ html.flow-v2:not(.js) .ticker-track { width: auto; }
     flex: 1 1 auto;
     min-width: 0;
   }
+}
+
+/* ================================================================
+   NEO-BRUTALIST THEME VARIANT — staged preview only (Dec 6, 2026).
+   Overrides the "annotated engineering field note" theme above with
+   a neo-brutalist system in the spirit of the @7deptdesign reference
+   (sec_03.jpg): cream paper, thick black borders, hard offset
+   shadows, vibrant pink / yellow / teal / purple blocks, chunky
+   buttons and cards. Content, copy, numbers, figures, and JS
+   behavior are unchanged — only the visual theme. The live site
+   (../portfolio-site-flow/) is untouched; this copy never deploys.
+   Structure: palette variables first, then component overrides in
+   page order. Every rule below wins by coming later in the file.
+   ================================================================ */
+
+:root {
+  --paper: #fff6e5;
+  --panel: #ffffff;
+  --ink: #111111;
+  --secondary: #4a5355;
+  --line: #111111;
+  --vermilion: #d81b60;      /* primary accent role -> deep hot pink, text-safe on cream */
+  --pink: #ff5c9e;           /* bright pink fills and graphics */
+  --yellow: #ffc700;
+  --teal: #00b8a9;
+  --purple: #a78bfa;         /* light enough for ink text at AA (deep purple + white was 4.2:1) */
+  --green: #7ed957;
+  --chapter: #fff6e5;        /* the Flow chapter flips from near-black to cream */
+  --dim-dark: #4a5355;       /* flow text now sits on cream, not dark */
+  --line-dark: #111111;
+  --shadow: 6px 6px 0 #111111;
+  --shadow-sm: 4px 4px 0 #111111;
+  --shadow-xs: 3px 3px 0 #111111;
+}
+
+::selection { background: var(--yellow); color: var(--ink); }
+
+a:hover { color: var(--vermilion); }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+/* ---------- header: thick rule, chunky resume button ---------- */
+.site-header { border-bottom: 3px solid var(--ink); }
+.site-nav a { font-weight: 600; }
+.resume-chip {
+  background: var(--yellow);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  box-shadow: var(--shadow-xs);
+  padding: 0.45rem 0.7rem;
+  font-weight: 600;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+.resume-chip:hover { color: var(--ink); transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--ink); }
+.resume-chip:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+
+/* ---------- label chips: eyebrows + case labels become stickers ---------- */
+.eyebrow,
+.case-label {
+  display: inline-block;
+  background: var(--yellow);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  box-shadow: var(--shadow-xs);
+  padding: 0.3rem 0.6rem;
+}
+.section-work > .wrap .eyebrow { background: var(--pink); }
+.section-ai .eyebrow { background: var(--teal); }
+.section-skills .eyebrow { background: var(--purple); }
+.section-experience .eyebrow { background: var(--green); }
+.section-contact .eyebrow { background: var(--pink); }
+.case-validation .case-label { background: var(--pink); }
+.case-scheduler .case-label { background: var(--yellow); }
+.case-migration .case-label { background: var(--teal); }
+
+/* ---------- stack labels become black chips ---------- */
+.hero-stack span,
+.tech-line span {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0.15rem 0.45rem;
+}
+
+/* ---------- hero: pink figure, strip as a tilted sticker card ---------- */
+.hero-fact strong { color: var(--vermilion); }
+.hero-strip {
+  position: relative;
+  background: var(--panel);
+  border: 3px solid var(--ink);
+  box-shadow: var(--shadow);
+  padding: 1rem 1rem 0.75rem;
+  transform: rotate(-2deg);
+  max-width: 260px;
+}
+.hero-strip svg { max-width: none; }
+.hero-strip::after {
+  content: "✳";
+  position: absolute;
+  top: -1.1rem;
+  right: -0.9rem;
+  font-size: 2.2rem;
+  line-height: 1;
+  color: var(--pink);
+  transform: rotate(15deg);
+}
+
+/* ---------- proof margins: thicker pink rule ---------- */
+.proof-rule { border-top: 3px solid var(--vermilion); }
+
+/* ---------- chunky buttons everywhere ---------- */
+.stage-btn,
+.motion-toggle,
+.ticker-toggle {
+  border: 3px solid var(--ink);
+  border-radius: 0;
+  box-shadow: var(--shadow-sm);
+  background: var(--panel);
+  color: var(--ink);
+  font-weight: 600;
+  transition: transform 0.08s ease, box-shadow 0.08s ease, background 0.08s ease;
+}
+.stage-btn:hover,
+.motion-toggle:hover,
+.ticker-toggle:hover {
+  border-color: var(--ink);
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+.stage-btn:active,
+.motion-toggle:active,
+.ticker-toggle:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.stage-btn[aria-pressed="true"],
+.motion-toggle[aria-pressed="true"] { border-color: var(--ink); }
+.stage-btn[data-stage="0"][aria-pressed="true"] { background: var(--yellow); color: var(--ink); }
+.stage-btn[data-stage="1"][aria-pressed="true"] { background: var(--pink); color: var(--ink); }
+.stage-btn[data-stage="2"][aria-pressed="true"] { background: var(--teal); color: var(--ink); }
+.motion-toggle[aria-pressed="true"] { background: var(--purple); color: var(--ink); }
+
+/* ---------- the Flow flips from dark chapter to cream card ---------- */
+.flow-wrap {
+  background: var(--chapter);
+  border-top: 3px solid var(--ink);
+  border-bottom: 3px solid var(--ink);
+}
+.flow-figure {
+  background: var(--panel);
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 var(--ink);
+  padding: 1.25rem 1.25rem 1.5rem;
+}
+.flow-svg { max-height: 50vh; max-height: 50svh; }
+.flow-kicker {
+  display: inline-block;
+  background: var(--yellow);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  box-shadow: var(--shadow-xs);
+  padding: 0.3rem 0.6rem;
+}
+.strip-label { fill: var(--ink); }
+.strip-note { fill: var(--secondary); }
+.flow-caption { color: var(--secondary); }
+html.flow-v2 .flow-evidence-line { color: var(--ink); border-top: 2px solid var(--ink); }
+html.flow-v2 .flow-evidence-label { color: var(--vermilion); }
+html.flow-v2 .flow-scrub-track { border-top: 3px solid var(--ink); }
+html.flow-v2 .flow-scrub-fill { background: var(--pink); height: 3px; }
+html.flow-v2 .flow-scrub-stop { color: var(--secondary); }
+html.flow-v2 .flow-scrub-stop::before { background: var(--ink); }
+html.flow-v2 .flow-scrub-handle {
+  border: 3px solid var(--ink);
+  background: var(--yellow);
+  width: 1rem;
+  height: 1rem;
+}
+html.flow-v2 .flow-scrub-hint { color: var(--secondary); }
+html.flow-v2 .flow-scrub-track:focus-visible { outline-color: var(--ink); }
+.flow-wrap :focus-visible { outline-color: var(--ink); }
+html.js.motion-off .flow-caption { border-top: 2px solid var(--ink); }
+
+/* ---------- platform scale: bold rules, pink figures ---------- */
+.scale-row { border-top: 2px solid var(--ink); }
+.scale-row:last-child { border-bottom: 2px solid var(--ink); }
+.scale-row dt { color: var(--vermilion); }
+
+/* ---------- cases: bold rules, bordered bars, per-case accents ---------- */
+.case { border-top: 3px solid var(--ink); }
+.bar { border: 2px solid var(--ink); }
+.bar-before { background: var(--ink); }
+.bar-after { background: var(--pink); }
+.case-scheduler .bar-after { background: var(--yellow); }
+.case-migration .bar-after { background: var(--teal); }
+.migration-figure {
+  background: var(--yellow);
+  border-top: 3px solid var(--ink);
+  border-bottom: 3px solid var(--ink);
+  padding: 2rem 0;
+}
+.migration-figure figcaption { color: var(--ink); }
+
+/* ---------- AI essay: disclosure becomes a card ---------- */
+.disclosure {
+  background: var(--panel);
+  border: 3px solid var(--ink);
+  box-shadow: var(--shadow-sm);
+  padding: 1rem 1.25rem;
+}
+
+/* ---------- ticker: yellow band ---------- */
+.ticker {
+  background: var(--yellow);
+  border-top: 3px solid var(--ink);
+  border-bottom: 3px solid var(--ink);
+}
+.ticker-set { color: var(--ink); font-weight: 600; }
+
+/* ---------- skills: interactive logo tiles (Dec 6, 2026) ----------
+   Replaces the compact text index (.skill-row, markup removed) with a
+   grid of rounded-square tiles: real logo (or monogram) + name, accent
+   backgrounds cycling pink / yellow / teal / purple / green. Tiles are
+   <details>: the "Seen in" reveal is native, so logo + name show with
+   JS off and the reveal works without JS. Hover lifts, press-down
+   shrinks the hard shadow. */
+.skill-groups { margin-top: 2rem; display: grid; gap: 2rem; }
+.skill-group-title {
+  font-family: var(--mono);
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: inline-block;
+  background: var(--panel);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  box-shadow: var(--shadow-xs);
+  padding: 0.3rem 0.6rem;
+  margin: 0 0 1rem;
+}
+.skill-group:nth-child(1) .skill-group-title { background: var(--pink); }
+.skill-group:nth-child(2) .skill-group-title { background: var(--yellow); }
+.skill-group:nth-child(3) .skill-group-title { background: var(--teal); }
+.skill-group:nth-child(4) .skill-group-title { background: var(--purple); }
+.skill-group:nth-child(5) .skill-group-title { background: var(--green); }
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(148px, 1fr));
+  gap: 1rem;
+  align-items: start;
+  margin: 0;
+  padding: 0;
+}
+.skill-tile {
+  --tile: var(--pink);
+  position: relative;
+  background: var(--tile);
+  border: 3px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.skill-grid .skill-tile:nth-child(5n+2) { --tile: var(--yellow); }
+.skill-grid .skill-tile:nth-child(5n+3) { --tile: var(--teal); }
+.skill-grid .skill-tile:nth-child(5n+4) { --tile: var(--purple); }
+.skill-grid .skill-tile:nth-child(5n+5) { --tile: var(--green); }
+.skill-tile:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
+.skill-tile:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--ink); }
+.skill-tile summary {
+  list-style: none;
+  cursor: pointer;
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.9rem 0.6rem;
+  text-align: center;
+}
+.skill-tile summary::-webkit-details-marker { display: none; }
+.skill-tile summary::marker { content: ""; }
+.skill-tile summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 14px; }
+.skill-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  background: var(--panel);
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  padding: 6px;
+}
+.skill-logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.skill-mono { font-weight: 800; font-size: 1.35rem; letter-spacing: 0.02em; color: var(--ink); line-height: 1; }
+.skill-name { font-weight: 700; font-size: 0.95rem; line-height: 1.2; color: var(--ink); }
+.skill-toggle {
+  position: absolute;
+  top: 0.45rem;
+  right: 0.65rem;
+  font-weight: 800;
+  font-size: 1.1rem;
+  line-height: 1;
+  color: var(--ink);
+  transition: transform 0.15s ease;
+}
+.skill-tile[open] .skill-toggle { transform: rotate(45deg); }
+.skill-tile .skill-seen {
+  margin: 0;
+  padding: 0.7rem 0.8rem 0.9rem;
+  border-top: 2px solid var(--ink);
+  font-size: 0.85rem;
+  color: var(--ink);
+}
+.skill-tile .skill-seen a { font-weight: 600; }
+/* Tile links stay black on hover: the global vermilion hover fails
+   contrast (1.7:1–3.2:1) against the five tile backgrounds. The
+   underline thickens instead, so hover is still visible. */
+.skill-tile .skill-seen a:hover { color: var(--ink); text-decoration-thickness: 2px; }
+@media (max-width: 720px) {
+  .skill-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 0.75rem; }
+  .skill-logo { width: 56px; height: 56px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skill-tile, .skill-toggle { transition: none; }
+}
+
+/* ---------- timeline: square markers, bold spine ---------- */
+.timeline { border-left: 3px solid var(--ink); }
+.timeline li::before {
+  border-radius: 0;
+  border: 2px solid var(--ink);
+  background: var(--panel);
+  width: 0.8rem;
+  height: 0.8rem;
+  left: -0.5rem;
+}
+.timeline li:first-child::before { background: var(--pink); }
+
+/* ---------- contact: email becomes a chunky yellow button ---------- */
+.contact-email a {
+  display: inline-block;
+  background: var(--yellow);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  box-shadow: var(--shadow);
+  padding: 0.2em 0.5em;
+  text-decoration: none;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+.contact-email a:hover {
+  color: var(--ink);
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0 var(--ink);
+}
+
+/* ---------- footer ---------- */
+.site-footer { border-top: 3px solid var(--ink); }
+
+/* ---------- mobile nav menu goes chunky too ---------- */
+.nav-menu summary {
+  border: 3px solid var(--ink);
+  background: var(--yellow);
+  box-shadow: var(--shadow-xs);
+}
+.nav-menu nav {
+  border: 3px solid var(--ink);
+  box-shadow: var(--shadow);
+  background: var(--panel);
+}
+
+/* ---------- small screens: tighter flow card so the rail stays in view ---------- */
+@media (max-width: 720px) {
+  .flow-figure { padding: 0.75rem 0.75rem 1rem; box-shadow: 5px 5px 0 var(--ink); }
+  .flow-svg { max-height: 44vh; max-height: 44svh; }
+  .hero-strip { max-width: 220px; }
 }

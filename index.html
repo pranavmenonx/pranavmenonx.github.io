@@ -56,13 +56,13 @@
         <figure class="hero-strip" aria-hidden="true">
           <svg viewBox="0 0 220 120" role="img" aria-label="">
             <title>Detail of the message strip</title>
-            <line x1="8" y1="92" x2="212" y2="92" stroke="#B8BBB4" stroke-width="1"></line>
+            <line x1="8" y1="92" x2="212" y2="92" stroke="#111111" stroke-width="1"></line>
             <line x1="28" y1="92" x2="28" y2="64" stroke="#171B1E" stroke-width="2"></line>
             <line x1="52" y1="92" x2="52" y2="74" stroke="#171B1E" stroke-width="2"></line>
             <line x1="71" y1="92" x2="71" y2="52" stroke="#171B1E" stroke-width="2"></line>
             <line x1="98" y1="92" x2="98" y2="70" stroke="#171B1E" stroke-width="2"></line>
             <line x1="118" y1="92" x2="118" y2="58" stroke="#171B1E" stroke-width="2"></line>
-            <line x1="142" y1="92" x2="142" y2="46" stroke="#B63E2B" stroke-width="3"></line>
+            <line x1="142" y1="92" x2="142" y2="46" stroke="#FF5C9E" stroke-width="3"></line>
             <line x1="168" y1="92" x2="168" y2="68" stroke="#171B1E" stroke-width="2"></line>
             <line x1="189" y1="92" x2="189" y2="76" stroke="#171B1E" stroke-width="2"></line>
             <line x1="206" y1="92" x2="206" y2="60" stroke="#171B1E" stroke-width="2"></line>
@@ -98,13 +98,13 @@
         <figure class="flow-figure" id="flowFigure">
           <div class="flow-stage" id="flowStage">
             <div class="flow-ghost" id="flowGhost" aria-hidden="true"><span id="flowGhostLabel">Arrival</span></div>
-            <svg class="flow-svg flow-svg-back" viewBox="0 0 900 360" role="img" aria-label="Conceptual message strip: irregular marks arrive, a vermilion decision mark checks them, and the survivors align into ordered lanes.">
+            <svg class="flow-svg flow-svg-back" viewBox="0 0 900 360" role="img" aria-label="Conceptual message strip: irregular marks arrive, a decision mark checks them, and the survivors align into ordered lanes.">
               <title>Message strip: arrival, validation, outcome</title>
-              <desc>One strip, three phases. Arrival: many irregular marks pour in. Validation: a vermilion decision mark rises and bad data stops. Outcome: the remaining marks align into ordered lanes. Abstract illustration, not a real architecture.</desc>
+              <desc>One strip, three phases. Arrival: many irregular marks pour in. Validation: a decision mark rises and bad data stops. Outcome: the remaining marks align into ordered lanes. Abstract illustration, not a real architecture.</desc>
               <defs>
                 <filter id="grain" x="0" y="0" width="100%" height="100%">
                   <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"></feTurbulence>
-                  <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.95  0 0 0 0 0.94  0 0 0 0 0.91  0 0 0 0.06 0"></feColorMatrix>
+                  <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"></feColorMatrix>
                 </filter>
               </defs>
               <g class="strip-phase" data-phase="0">
@@ -119,8 +119,8 @@
                 <text class="strip-label" x="8" y="30">Routed outcome</text>
                 <text class="strip-note" x="8" y="52">clean work routed onward, each workflow with a clear owner</text>
               </g>
-              <line x1="8" y1="200" x2="892" y2="200" stroke="#3a4148" stroke-width="1"></line>
-              <g id="flowMarks" stroke="#F2F0E9" stroke-width="2">
+              <line x1="8" y1="200" x2="892" y2="200" stroke="#111111" stroke-width="1"></line>
+              <g id="flowMarks" stroke="#111111" stroke-width="2">
                 <line x1="60" y1="200" x2="60" y2="172" data-x0="60" data-h0="28" data-x1="80" data-side="l"></line>
                 <line x1="92" y1="200" x2="92" y2="182" data-x0="92" data-h0="18" data-x1="118" data-side="l"></line>
                 <line x1="118" y1="200" x2="118" y2="158" data-x0="118" data-h0="42" data-x1="156" data-side="l"></line>
@@ -149,7 +149,7 @@
               <rect x="0" y="0" width="900" height="360" filter="url(#grain)" opacity="0.5" pointer-events="none"></rect>
             </svg>
             <svg class="flow-svg flow-svg-front" viewBox="0 0 900 360" aria-hidden="true">
-              <line id="flowDecision" x1="450" y1="200" x2="450" y2="200" stroke="#B63E2B" stroke-width="3"></line>
+              <line id="flowDecision" x1="450" y1="200" x2="450" y2="200" stroke="#FF5C9E" stroke-width="3"></line>
             </svg>
           </div>
           <div class="flow-captions">
@@ -354,33 +354,133 @@
       <div class="story">
         <p class="eyebrow">Skills</p>
         <h2 id="skills-title">What I reach for, and where it shows up.</h2>
-        <dl class="skill-index">
-          <div class="skill-row">
-            <dt>Languages</dt>
-            <dd>Java · Python · C# · JavaScript · TypeScript · SQL · Rust</dd>
-            <dd class="skill-seen">Seen in: <a href="#validation">validation</a>, <a href="#scheduler">scheduler</a>, <a href="#migration">migration</a></dd>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3 class="skill-group-title">Languages</h3>
+            <div class="skill-grid">
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/java-original.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">Java</span></summary>
+                <p class="skill-seen">Seen in: <a href="#validation">validation</a>, <a href="#scheduler">scheduler</a></p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/python-original.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">Python</span></summary>
+                <p class="skill-seen">Listed skill — not named in a case on this page.</p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/csharp-original.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">C#</span></summary>
+                <p class="skill-seen">Seen in: <a href="#migration">migration</a></p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/javascript-original.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">JavaScript</span></summary>
+                <p class="skill-seen">Listed skill — not named in a case on this page.</p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/typescript-original.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">TypeScript</span></summary>
+                <p class="skill-seen">Seen in: <a href="#experience">experience</a></p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><span class="skill-mono">SQL</span></span><span class="skill-name">SQL</span></summary>
+                <p class="skill-seen">Seen in: <a href="#ai">diagnostics &amp; triage</a></p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/rust-original.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">Rust</span></summary>
+                <p class="skill-seen">Listed skill — not named in a case on this page.</p>
+              </details>
+            </div>
           </div>
-          <div class="skill-row">
-            <dt>Backend &amp; infrastructure</dt>
-            <dd>Spring Boot · Kafka · Kubernetes · Docker · Azure · FastAPI · REST APIs · system design</dd>
-            <dd class="skill-seen">Seen in: <a href="#platform">platform</a>, <a href="#scheduler">scheduler</a></dd>
+          <div class="skill-group">
+            <h3 class="skill-group-title">Backend &amp; infrastructure</h3>
+            <div class="skill-grid">
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/spring-original.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">Spring Boot</span></summary>
+                <p class="skill-seen">Seen in: <a href="#validation">validation</a>, <a href="#scheduler">scheduler</a></p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/apachekafka-original.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">Kafka</span></summary>
+                <p class="skill-seen">Seen in: <a href="#platform">platform</a>, <a href="#scheduler">scheduler</a></p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/kubernetes-plain.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">Kubernetes</span></summary>
+                <p class="skill-seen">Seen in: <a href="#platform">platform</a></p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/docker-original.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">Docker</span></summary>
+                <p class="skill-seen">Listed skill — not named in a case on this page.</p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/azure-original.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">Azure</span></summary>
+                <p class="skill-seen">Listed skill — not named in a case on this page.</p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/fastapi-original.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">FastAPI</span></summary>
+                <p class="skill-seen">Listed skill — not named in a case on this page.</p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><span class="skill-mono">&lt;/&gt;</span></span><span class="skill-name">REST APIs</span></summary>
+                <p class="skill-seen">Seen in: <a href="#migration">migration</a></p>
+              </details>
+            </div>
           </div>
-          <div class="skill-row">
-            <dt>Data</dt>
-            <dd>PostgreSQL · Cassandra · Redis · Elasticsearch · MySQL · Pandas · data modeling</dd>
-            <dd class="skill-seen">Seen in: <a href="#scheduler">scheduler</a>, <a href="#platform">platform</a></dd>
+          <div class="skill-group">
+            <h3 class="skill-group-title">Data</h3>
+            <div class="skill-grid">
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/postgresql-original.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">PostgreSQL</span></summary>
+                <p class="skill-seen">Listed skill — not named in a case on this page.</p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/cassandra-original.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">Cassandra</span></summary>
+                <p class="skill-seen">Listed skill — not named in a case on this page.</p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/redis-original.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">Redis</span></summary>
+                <p class="skill-seen">Listed skill — not named in a case on this page.</p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/elasticsearch-original.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">Elasticsearch</span></summary>
+                <p class="skill-seen">Seen in: <a href="#scheduler">scheduler</a></p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/mysql-original.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">MySQL</span></summary>
+                <p class="skill-seen">Listed skill — not named in a case on this page.</p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/pandas-original.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">Pandas</span></summary>
+                <p class="skill-seen">Listed skill — not named in a case on this page.</p>
+              </details>
+            </div>
           </div>
-          <div class="skill-row">
-            <dt>AI tooling</dt>
-            <dd>MCP servers · RAG · tool calling · prompt engineering · LangChain · AI evaluation · workflow orchestration</dd>
-            <dd class="skill-seen">Seen in: <a href="#ai">diagnostics &amp; triage</a></dd>
+          <div class="skill-group">
+            <h3 class="skill-group-title">AI tooling</h3>
+            <div class="skill-grid">
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><span class="skill-mono">MCP</span></span><span class="skill-name">MCP servers</span></summary>
+                <p class="skill-seen">Seen in: <a href="#ai">diagnostics &amp; triage</a></p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><span class="skill-mono">RAG</span></span><span class="skill-name">RAG</span></summary>
+                <p class="skill-seen">Seen in: <a href="#ai">diagnostics &amp; triage</a></p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><img src="assets/logos/langchain.svg" alt="" width="56" height="56" loading="lazy"></span><span class="skill-name">LangChain</span></summary>
+                <p class="skill-seen">Seen in: <a href="#ai">diagnostics &amp; triage</a></p>
+              </details>
+            </div>
           </div>
-          <div class="skill-row">
-            <dt>Systems concepts</dt>
-            <dd>Microservices · event-driven architecture · asynchronous processing · distributed workflows · high-concurrency systems · low-latency systems</dd>
-            <dd class="skill-seen">Seen in: <a href="#platform">platform</a></dd>
+          <div class="skill-group">
+            <h3 class="skill-group-title">Systems concepts</h3>
+            <div class="skill-grid">
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><span class="skill-mono">μS</span></span><span class="skill-name">Microservices</span></summary>
+                <p class="skill-seen">Seen in: <a href="#platform">platform</a></p>
+              </details>
+              <details class="skill-tile">
+                <summary><span class="skill-toggle" aria-hidden="true">+</span><span class="skill-logo"><span class="skill-mono">EDA</span></span><span class="skill-name">Event-driven architecture</span></summary>
+                <p class="skill-seen">Seen in: <a href="#platform">platform</a></p>
+              </details>
+            </div>
           </div>
-        </dl>
+        </div>
       </div>
     </div>
   </section>
